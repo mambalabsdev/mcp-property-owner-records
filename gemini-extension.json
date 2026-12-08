@@ -1,0 +1,25 @@
+{
+  "name": "mcp-property-owner-records",
+  "version": "1.0.3",
+  "description": "MCP server for Property Owner Records. Owners of record, mailing address, and values from public county tax rolls in 6 US states. Runs on Apify.",
+  "mcpServers": {
+    "mcp-property-owner-records": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-property-owner-records"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}

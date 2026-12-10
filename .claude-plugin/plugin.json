@@ -1,0 +1,47 @@
+{
+  "name": "mamba-property-owner-records",
+  "displayName": "Property Owner Records",
+  "version": "1.0.3",
+  "description": "MCP server for Property Owner Records. Owners of record, mailing address, and values from public county tax rolls in 6 US states. Runs on Apify.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/property-owner-records",
+  "repository": "https://github.com/mambalabsdev/mcp-property-owner-records",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "property owner",
+    "parcel",
+    "county assessor",
+    "tax roll",
+    "real estate"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/property-owner-records",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-property-owner-records/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-property-owner-records": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-property-owner-records@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

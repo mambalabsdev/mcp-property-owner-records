@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-property-owner-records"
+        "@mambalabsdev/mcp-property-owner-records@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"

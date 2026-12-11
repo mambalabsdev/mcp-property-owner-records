@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Property Owner Records actor on Apify. Addresses or parcels in, owners of record from county tax rolls out.
 
+![Property Owner Records output sample](docs/screenshots/property-owner-records.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)

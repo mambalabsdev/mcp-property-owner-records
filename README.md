@@ -90,6 +90,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `county` | string | no | Optional county name, such as Wake or St. Lawrence, to narrow parcel_ids, owner_names, and zip_codes. Does not apply to addresses. |
 | `owner_match` | string | no | starts_with (default): the owner name starts with your text. contains: the text appears anywhere in the name; slower, so add a county. |
 | `max_results_per_lookup` | number | no | Parcel rows per address, parcel ID, owner name, or ZIP, from 1 to 5000. Default 25. |
+| `owner_flags` | boolean | no | true adds absentee_owner, owner_out_of_state, and owner_is_entity to each parcel row, read from the same row. No extra charge. Default false. |
 | `max_charge_usd` | string | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing

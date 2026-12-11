@@ -228,6 +228,7 @@ server.registerTool(
       county: z.string().optional().describe("Optional county name, such as Wake or St. Lawrence, to narrow parcel_ids, owner_names, and zip_codes. Does not apply to addresses."),
       owner_match: z.enum(["starts_with","contains"]).optional().describe("starts_with (default): the owner name starts with your text. contains: the text appears anywhere in the name; slower, so add a county."),
       max_results_per_lookup: z.number().optional().describe("Parcel rows per address, parcel ID, owner name, or ZIP, from 1 to 5000. Default 25."),
+      owner_flags: z.boolean().optional().describe("true adds absentee_owner, owner_out_of_state, and owner_is_entity to each parcel row, read from the same row. No extra charge. Default false."),
       max_charge_usd: z.string().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
   },

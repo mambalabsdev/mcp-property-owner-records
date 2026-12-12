@@ -1,7 +1,7 @@
 {
   "name": "mamba-property-owner-records",
   "displayName": "Property Owner Records",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Property Owner Records. Owners of record, mailing address, and values from public county tax rolls in 6 US states. Runs on Apify.",
   "author": {
     "name": "Mamba Labs",
@@ -37,7 +37,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-property-owner-records@1.0.3"
+        "@mambalabsdev/mcp-property-owner-records@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
